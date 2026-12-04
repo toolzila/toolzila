@@ -1,2 +1,1 @@
-# After AdSense approval, add your line here, for example:
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+google.com, pub-5232850005195532, DIRECT, f08c47fec0942fa0
